@@ -1,0 +1,29 @@
+[project]
+name = "folder-sorter"
+version = "0.1.0"
+description = "Design projects ko Year / Month / Customer ke hisaab se sort karne wala tool"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "openpyxl>=3.1.5",
+    "pillow>=13.0.0",
+    "pystray>=0.19.5",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+folder-sorter = "sorter.server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.3,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "sorter"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+    "pytest>=9.2.0",
+]

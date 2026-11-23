@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Theme: violet accent on warm neutral greys. Dark mode follows Windows settings. */
+:root {
+  --bg: #f6f5f3;
+  --card: #ffffff;
+  --text: #1c1917;
+  --muted: #78716c;
+  --line: #e7e5e4;
+  --accent: #7c3aed;
+  --accent-soft: #f3efff;
+  --warn: #b45309;
+  --warn-soft: #fef6e7;
+  --ok: #15803d;
+  --ok-soft: #eaf7ee;
+  --danger: #be123c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131211;
+    --card: #1c1b19;
+    --text: #ecebe9;
+    --muted: #a8a29e;
+    --line: #2f2d2a;
+    --accent: #a78bfa;
+    --accent-soft: #251f38;
+    --warn: #f5b54a;
+    --warn-soft: #2d2412;
+    --ok: #5fd28a;
+    --ok-soft: #142a1c;
+    --danger: #fb7185;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-danger: var(--danger);
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--accent-soft);
+}
